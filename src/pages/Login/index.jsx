@@ -34,42 +34,38 @@ const Login = () => {
   };
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-slate-50 p-4">
-      <section className="w-full max-w-sm rounded-xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
-        <div className="mb-7">
-          <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-sky-600">Welcome</p>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900">Sign in</h1>
-          <p className="mt-2 text-sm text-slate-500">Sign in to continue to the starter app.</p>
+    <main className="flex min-h-screen items-center justify-center bg-[#0b0f14] p-4 text-slate-100">
+      <section className="w-full max-w-xs">
+        <div className="mb-6 text-center">
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">Stockroom</p>
+          <h1 className="text-2xl font-bold text-slate-100">Sign in</h1>
+          <p className="mt-2 text-sm text-slate-400">Use any username or password to simulate login.</p>
         </div>
 
-        <div className="mb-6 rounded-lg border border-sky-100 bg-sky-50 px-3 py-2.5 text-sm text-sky-800">
-          You can use any username or password to simulate the login.
-        </div>
-
-        <form className="flex flex-col gap-4" onSubmit={submit}>
-          <label className="flex flex-col gap-1.5 text-sm font-medium text-slate-700">
+        <form className="flex flex-col gap-3" onSubmit={submit}>
+          <label className="flex flex-col gap-1.5 text-sm font-medium text-slate-300">
             Username
             <input
-              className="rounded-md border border-slate-300 px-3 py-2.5 font-normal outline-none transition placeholder:text-slate-400 focus:border-sky-500 focus:ring-2 focus:ring-sky-100"
-              placeholder="Enter your username"
+              className="border border-slate-700 bg-slate-900 px-3 py-2 font-normal text-slate-100 outline-none placeholder:text-slate-500 focus:border-emerald-500"
+              placeholder="Username"
               autoComplete="username"
               value={username}
               onChange={(event) => setUsername(event.target.value)}
             />
           </label>
-          <label className="flex flex-col gap-1.5 text-sm font-medium text-slate-700">
+          <label className="flex flex-col gap-1.5 text-sm font-medium text-slate-300">
             Password
             <input
-              className="rounded-md border border-slate-300 px-3 py-2.5 font-normal outline-none transition placeholder:text-slate-400 focus:border-sky-500 focus:ring-2 focus:ring-sky-100"
+              className="border border-slate-700 bg-slate-900 px-3 py-2 font-normal text-slate-100 outline-none placeholder:text-slate-500 focus:border-emerald-500"
               type="password"
-              placeholder="Enter your password"
+              placeholder="Password"
               autoComplete="current-password"
               value={password}
               onChange={(event) => setPassword(event.target.value)}
             />
           </label>
           <button
-            className="mt-1 rounded-md bg-sky-600 px-3 py-2.5 font-semibold text-white transition hover:bg-sky-700 active:bg-sky-800 disabled:cursor-not-allowed disabled:opacity-60"
+            className="mt-1 bg-emerald-500 px-3 py-2 font-semibold text-slate-950 transition hover:bg-emerald-400 disabled:cursor-not-allowed disabled:opacity-60"
             type="submit"
             disabled={isSubmitting}>
             {isSubmitting ? 'Signing in…' : 'Login'}
