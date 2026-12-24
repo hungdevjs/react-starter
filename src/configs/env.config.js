@@ -7,9 +7,9 @@ const envSchema = zod.object({
 });
 
 const envs = envSchema.parse({
-  APP_ENV: process.env.NEXT_PUBLIC_APP_ENV,
+  APP_ENV: process.env.VITE_APP_ENV,
 
-  BACKEND_URL: process.env.NEXT_PUBLIC_BACKEND_URL,
+  BACKEND_URL: process.env.VITE_BACKEND_URL,
 });
 
 export default envs;

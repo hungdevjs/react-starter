@@ -5,8 +5,8 @@ import Login from '../pages/Login';
 const AuthRoutes = () => {
   return (
     <Routes>
-      <Route path="/login" component={Login} />
-      <Route path="/*" component={<Navigate to="/" replace />} />
+      <Route path="/login" element={Login} />
+      <Route path="/*" element={<Navigate to="/" replace />} />
     </Routes>
   );
 };

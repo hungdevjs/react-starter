@@ -5,6 +5,8 @@ import useAuthStore from '../stores/auth.store';
 import { getMe } from '../services/auth.service';
 
 const useAuth = () => {
+  const initialized = useAuthStore((state) => state.initialized);
+  const user = useAuthStore((state) => state.user);
   const setInitialized = useAuthStore((state) => state.setInitialized);
   const setUser = useAuthStore((state) => state.setUser);
 
@@ -24,6 +26,8 @@ const useAuth = () => {
   useEffect(() => {
     checkAuth();
   }, []);
+
+  return { initialized, user };
 };
 
 export default useAuth;

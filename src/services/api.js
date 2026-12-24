@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-import { ACCESS_TOKEN } from '../utils/constant.util';
+import { ACCESS_TOKEN } from '../utils/constants';
 import envs from '../configs/env.confg';
 
 const { BACKEND_URL } = envs;
@@ -14,7 +14,6 @@ const api = axios.create({
 
 api.interceptors.request.use(
   (config) => {
-    // load JWT token, from localStorage for example
     const token = localStorage.getItem(ACCESS_TOKEN);
 
     if (token) {
@@ -29,9 +28,7 @@ api.interceptors.request.use(
 );
 
 api.interceptors.response.use(
-  (response) => {
-    return response;
-  },
+  (response) => response,
   (err) => {
     const message = (err.response && err.response.data) || err.message;
     throw new Error(message);

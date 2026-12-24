@@ -5,8 +5,8 @@ import Home from '../pages/Home';
 const MainRoutes = () => {
   return (
     <Routes>
-      <Route path="/" component={Home} />
-      <Route path="/*" component={<Navigate to="/" replace />} />
+      <Route path="/" element={Home} />
+      <Route path="/*" element={<Navigate to="/" replace />} />
     </Routes>
   );
 };
