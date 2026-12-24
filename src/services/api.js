@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 import { ACCESS_TOKEN } from '../utils/constants';
-import envs from '../configs/env.confg';
+import envs from '../configs/env.config';
 
 const { BACKEND_URL } = envs;
 
